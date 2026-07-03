@@ -20,8 +20,6 @@ export async function signup(req, res) {
     const token = await createJwtToken(user.id)
     console.log(token)
     res.status(201).json({ token, user })
-
-    res.status(201).json({ user })
 }
 
 // 로그인
